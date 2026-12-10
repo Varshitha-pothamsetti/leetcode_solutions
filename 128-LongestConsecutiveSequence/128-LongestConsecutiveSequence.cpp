@@ -1,4 +1,4 @@
-// Last updated: 18/08/2026, 21:20:35
+// Last updated: 10/12/2026, 18:58:03
 1class Solution {
 2public:
 3    int longestConsecutive(vector<int>& nums) {
