@@ -1,4 +1,4 @@
-// Last updated: 17/09/2026, 20:37:07
+// Last updated: 18/12/2026, 19:20:51
 1class Solution {
 2public:
 3    int jump(vector<int>& nums) {
