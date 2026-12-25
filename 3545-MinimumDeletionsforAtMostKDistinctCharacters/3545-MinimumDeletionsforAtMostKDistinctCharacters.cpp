@@ -1,4 +1,4 @@
-// Last updated: 22/12/2026, 20:00:04
+// Last updated: 25/12/2026, 20:14:04
 1class Solution {
 2public:
 3    int minDeletion(string s, int k) {
